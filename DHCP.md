@@ -1,1 +1,1 @@
-goagihaogjpoe t
+DHCP stand for Dynamic Host Configuration Protocol. This protocol is the one the distributes IP addresses to all devices on the network. DHCP also helps to configure the subnet mask and default gateway. In Lab 1, the directions told us specifically to not use DHCP to configure the IP addresses because we did it manually.
