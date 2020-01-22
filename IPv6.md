@@ -1,1 +1,1 @@
-asgaera
+IPv6 stands for Internet Protocol Version 6. This is the most recent version of IP's. The creation of this new version is due to the up coming depletion of all IPv4 addresses. This is because there are so many devices that there aren't enought addresses for each one. There fore a new version needs to be created to accompany of the device people have. The new configuration will be eight groups of 4 hexadecimal numbers for example: 2001:0000:0000:0cd3:3e4f:0000:0462:3e7a
