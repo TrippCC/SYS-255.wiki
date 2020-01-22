@@ -1,1 +1,1 @@
-dfhgs rysrts
+whoami is a command used in consoles to display to current users name and domain. It also displays the privileges of the current user. If given parameters it can also display the name is different formats.
