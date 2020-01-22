@@ -7,3 +7,5 @@ In the we created networks in our vSphere environment. We also configured a fire
 * [[DHCP|DHCP]]
 * [[Whoami Command|Whoami Command]]
 * [[IPv6|IPv6]]
+
+## Lab 2
