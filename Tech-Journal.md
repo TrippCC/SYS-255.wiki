@@ -9,3 +9,5 @@ In the we created networks in our vSphere environment. We also configured a fire
 * [[IPv6|IPv6]]
 
 ## Lab 2
+
+In this lab we booted up the active directory server and we changed the Admin password. We also changes the IP address, subnet mask, default gateway, DNS server,and computer name. We then rebooted the system and checked to see if our name was correct and that we had access to the internet. However because I didn't have permission to change the network adapter I was unable to connect to the internet. Then we installed the Active Directory Domain Services. We then promoted that VM to be the primary domain controller. Changed the root domain name to myname.local. We then added new hosts for the DNS manager for fw01-mason and the reverse lookup. We also created named domain users on ad01 both and admin one and one with regular permissions. Then we changed the preferred DNS server on our work station to 10.0.5.5. Then we joined our workstation to the new domain.
